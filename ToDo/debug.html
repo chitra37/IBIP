@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debug Todo App</title>
+</head>
+<body>
+    <h1>Debug Todo App</h1>
+    <button onclick="testAPI()">Test API</button>
+    <button onclick="testAddTask()">Test Add Task</button>
+    <div id="output"></div>
+
+    <script>
+        async function testAPI() {
+            try {
+                const response = await fetch('http://localhost:3000/api/tasks');
+                const tasks = await response.json();
+                document.getElementById('output').innerHTML = '<pre>' + JSON.stringify(tasks, null, 2) + '</pre>';
+            } catch (error) {
+                document.getElementById('output').innerHTML = 'Error: ' + error.message;
+            }
+        }
+
+        async function testAddTask() {
+            try {
+                const response = await fetch('http://localhost:3000/api/tasks', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        title: 'Debug Test Task',
+                        description: 'Testing from debug page',
+                        priority: 'medium',
+                        category: 'work'
+                    }),
+                });
+                
+                const result = await response.json();
+                document.getElementById('output').innerHTML = '<pre>Add result: ' + JSON.stringify(result, null, 2) + '</pre>';
+            } catch (error) {
+                document.getElementById('output').innerHTML = 'Add Error: ' + error.message;
+            }
+        }
+    </script>
+</body>
+</html>

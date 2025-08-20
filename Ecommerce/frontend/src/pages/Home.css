@@ -1,0 +1,120 @@
+.home-container {
+  background: linear-gradient(
+      rgba(210, 162, 173, 0.85),
+      rgba(199, 229, 225, 0.85)
+    ),
+    url('/images/wp2.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.home-title {
+  color: #e91e63;
+  font-size: 42px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.home-subtitle {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #444;
+  text-align: center;
+}
+
+.home-buttons {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.home-buttons button {
+  background: linear-gradient(135deg, #e91e63, #ff4081);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  margin: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.home-buttons button:hover {
+  background: linear-gradient(135deg, #c2185b, #f06292);
+  transform: scale(1.05);
+}
+
+.featured-title {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 600;
+  text-align: center;
+}
+
+.featured-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 0 10px;
+}
+
+.product-card {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #ddd;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+
+.product-card:hover {
+    cursor: pointer;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.product-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.product-card h4 {
+  font-size: 20px;
+  margin: 10px 0 6px;
+  font-weight: 600;
+  color: #222;
+}
+
+.product-card p {
+  font-size: 15px;
+  color: #666;
+  margin: 4px 0;
+}
+
+/* Responsive Improvements */
+@media (max-width: 768px) {
+  .home-title {
+    font-size: 32px;
+  }
+
+  .home-buttons button {
+    width: 90%;
+    margin: 10px auto;
+    display: block;
+  }
+
+  .featured-products-grid {
+    padding: 0;
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "smart-todo",
+  "version": "1.0.0",
+  "description": "Smart To-Do - Manage daily tasks with a sleek, user-friendly interface",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["todo", "task", "management", "mongodb", "nodejs"],
+  "author": "Smart To-Do Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongoose": "^8.17.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "body-parser": "^2.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

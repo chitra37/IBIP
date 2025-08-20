@@ -1,0 +1,85 @@
+.orders-container {
+  background: linear-gradient(to right, #fff8f0, #f0f4ff);
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.orders-title {
+  text-align: center;
+  font-size: 36px;
+  color: #4a148c;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.back-products-btn {
+  display: block;
+  margin: 0 auto 30px;
+  background-color: #e91e63;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+}
+
+.back-products-btn:hover {
+  background-color: #c2185b;
+}
+
+.orders-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.order-card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px 20px;
+  box-shadow: 0 8px 20px rgba(74, 20, 140, 0.05);
+  transition: transform 0.3s ease;
+  border: 1px solid #f3e5f5;
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+}
+
+.order-card h4 {
+  font-size: 18px;
+  color: #6a1b9a;
+  margin-bottom: 10px;
+}
+
+.order-card p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.order-items {
+  margin-top: 12px;
+  padding-left: 18px;
+  list-style-type: disc;
+}
+
+.order-items li {
+  margin-bottom: 6px;
+  font-size: 15px;
+  color: #444;
+}
+
+.empty-message {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 40px;
+  color: #888;
+}
